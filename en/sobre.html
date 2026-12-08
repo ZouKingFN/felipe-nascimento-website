@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" type="image/png" href="../assets/logo.PNG">
     <title>About | Felipe Nascimento – Brazilian Zouk Artist</title>
-    <meta name="description" content="Learn more about Felipe Nascimento, Brazilian Zouk teacher, DJ, and international artist. Also about the partnership Felipe & Nina.">
+    <meta name="description" content="Felipe Nascimento is an artist, educator, international Brazilian Zouk and Urban Zouk teacher, Physical Education graduate (UnB), musician, DJ, BZDC judge, and Reiki practitioner.">
     <link rel="canonical" href="https://fnzouk.com.br/en/sobre.html">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -16,14 +16,16 @@
         .page-header { padding-top: 7rem; padding-bottom: 4rem; background-color: var(--color-bg-alt); text-align: center; }
         .page-header h1 { color: var(--color-secondary); }
         .about-content { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: flex-start; margin-top: 2rem; }
-        .about-image { width: 100%; border-radius: 12px; }
+        .about-image-wrapper { position: sticky; top: 7rem; }
+        .about-image { width: 100%; border-radius: 12px; box-shadow: 0 20px 40px rgba(0,0,0,0.5); border: 1px solid rgba(212, 175, 55, 0.2); }
         .about-text h2 { font-size: 2rem; margin-bottom: 1.5rem; }
-        .about-text p { color: var(--color-text-muted); line-height: 1.9; margin-bottom: 1rem; }
+        .about-text p { color: #d0d0d0; font-size: 1.08rem; line-height: 1.8; margin-bottom: 1.5rem; }
         .about-text .highlight { color: var(--color-secondary); font-weight: 700; }
-        @media (max-width: 768px) { .about-content { grid-template-columns: 1fr; gap: 2rem; } .about-text { order: -1; } }
+        .about-closing { border-left: 3px solid var(--color-secondary); padding-left: 1.25rem; margin-top: 2rem; font-size: 1.15rem !important; color: #fff !important; font-style: italic; }
+        @media (max-width: 768px) { .about-content { grid-template-columns: 1fr; gap: 2rem; } .about-image-wrapper { position: static; } .about-text { order: -1; } }
         @media (max-width: 480px) { .page-header { padding-top: 7rem; padding-bottom: 2rem; } .about-content { gap: 1.5rem; } .about-text p { font-size: 1rem; } }
         .tabs-container { margin-top: 1rem; }
-        .tabs-header { display: flex; gap: 1rem; margin-bottom: 2.5rem; border-bottom: 1px solid rgba(255,255,255,0.08); padding-bottom: 0; }
+        .tabs-header { display: flex; justify-content: center; gap: 1rem; margin-bottom: 2.5rem; border-bottom: 1px solid rgba(255,255,255,0.08); padding-bottom: 0; }
         .tab-btn { background: none; border: none; color: var(--color-text-muted); font-family: var(--font-primary); font-size: 1rem; font-weight: 600; padding: 0.75rem 1.5rem; cursor: pointer; border-bottom: 2px solid transparent; margin-bottom: -1px; transition: all 0.3s ease; text-transform: uppercase; letter-spacing: 1px; }
         .tab-btn.active { color: var(--color-secondary); border-bottom-color: var(--color-secondary); }
         .tab-content { display: none; animation: fadeIn 0.4s ease; }
@@ -99,14 +101,17 @@
                 <div id="tab-felipe" class="tab-content active">
                     <div class="about-content">
                         <div class="about-text">
-                            <h2>Who is <span class="highlight">Felipe Nascimento?</span></h2>
-                            <p>Felipe Nascimento is a Brazilian Zouk teacher, DJ, Jack & Jill judge, and content creator based in Brasília, DF. With over 10 years of experience in the dance world, he has built a unique artistic identity that combines technique, musicality, and emotional connection.</p>
-                            <p>His teaching methodology focuses on three pillars: <strong>body awareness</strong>, <strong>musical interpretation</strong>, and <strong>authentic communication between partners</strong>. Felipe believes that dance is a universal language — and that everyone has something powerful to express through it.</p>
-                            <p>Internationally recognized, he has taught at some of the most prestigious congresses in Europe, the USA, and Latin America, including the Dutch Zouk Congress, Zurich Zouk Congress, ZoukMX, Atlanta Zouk, and Ireland Zouk Family.</p>
-                            <p>As a DJ, he carries a technical and emotional approach to curating sets that serve both social dancing and Jack & Jill competitions, always balancing energy, musicality, and crowd connection.</p>
-                            <p><strong style="color: var(--color-secondary); font-size: 1.2rem;">Dance is freedom. And freedom is for everyone.</strong></p>
+                            <h2>Felipe <span class="highlight">Nascimento</span></h2>
+                            <p>Felipe Nascimento is an artist, educator, and dance teacher working internationally in Brazilian Zouk and Urban Zouk. Holding a degree in Physical Education from the University of Brasília (UnB), he is also a musician, DJ, and Reiki practitioner. His path brings together diverse fields of knowledge and experience, connecting music, movement, expression, and body awareness.</p>
+                            <p>His relationship with music began long before dance. Trained as a guitarist, he grew up listening to Rock, Heavy Metal and its subgenres, as well as Rap and Hip Hop. This musical background directly shaped the development of his artistic identity and the way he explores musical interpretation through movement.</p>
+                            <p>His journey with Urban Zouk began in 2013, exploring the connections between Brazilian Zouk and Hip Hop culture. In 2015, alongside Michele Canella, he launched the first Urban Zouk class in Brasília, helping to introduce and develop the style in the city. Since then, his work has been defined by the investigation of movement, improvisation, and individual expression within Zouk.</p>
+                            <p>His background in Physical Education adds a technical and scientific perspective to his work. Through biomechanics and the study of human movement, he explores principles of body control, mechanical efficiency, coordination, and adaptability. His teaching aims to build a deeper understanding of movement and the mechanisms behind its execution, empowering dancers to make conscious choices and adapt their dance to different situations.</p>
+                            <p>Musicality is another central pillar of his work. His experience as a musician and, later, as a Brazilian Zouk DJ broadened his connection with different genres, structures, and musical elements. His approach explores the relationship between rhythm, accentuation, dynamics, and interpretation, encouraging dancers to cultivate deeper listening and discover new possibilities of expression within the music.</p>
+                            <p>Alongside his academic and artistic background, Felipe grew up in an esoteric environment, developing an early interest in spirituality and different perspectives on energy and consciousness. He is a Reiki practitioner and maintains an ongoing connection with practices and concepts related to chakras, energetic awareness, and connection. This dimension is an integral part of his personal view on the body and human experience.</p>
+                            <p>His work also extends to the Brazilian Zouk community as a whole. Beyond teaching and DJing, he serves as an official BZDC Jack &amp; Jill judge and coordinator, actively contributing to initiatives focused on the growth and organization of the scene.</p>
+                            <p class="about-closing">Bridging technique and expression, music and movement, science and spirituality, Felipe develops work that seeks to understand dance across all its dimensions — as a bodily practice, an artistic language, and an experience of connection.</p>
                         </div>
-                        <div>
+                        <div class="about-image-wrapper">
                             <img src="../assets/felipe.jpeg" alt="Felipe Nascimento" class="about-image">
                         </div>
                     </div>
