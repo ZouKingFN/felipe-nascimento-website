@@ -30,6 +30,11 @@
         .tab-btn.active { color: var(--color-secondary); border-bottom-color: var(--color-secondary); }
         .tab-content { display: none; animation: fadeIn 0.4s ease; }
         .tab-content.active { display: block; }
+        .bio-panel { display: none; animation: fadeIn 0.45s ease; }
+        .bio-panel.active { display: block; }
+        .bio-toggle-btn { display: inline-flex; align-items: center; gap: 0.65rem; margin-top: 1.5rem; padding: 0.9rem 1.8rem; background: transparent; color: var(--color-secondary); border: 1.5px solid var(--color-secondary); border-radius: 999px; font-family: 'Outfit', sans-serif; font-size: 0.95rem; font-weight: 600; letter-spacing: 0.5px; cursor: pointer; transition: all 0.3s ease; }
+        .bio-toggle-btn:hover { background: rgba(212, 175, 55, 0.12); transform: translateY(-2px); box-shadow: 0 8px 20px rgba(212, 175, 55, 0.15); }
+        .bio-toggle-btn i { font-size: 1.1rem; transition: transform 0.3s ease; }
         @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
         .world-section { position: relative; padding: 6rem 0; background: var(--color-bg); overflow: hidden; }
         .world-watermark { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); font-size: clamp(4rem, 15vw, 12rem); font-weight: 800; color: rgba(255,255,255,0.02); white-space: nowrap; pointer-events: none; letter-spacing: 0.1em; }
@@ -100,16 +105,32 @@
 
                 <div id="tab-felipe" class="tab-content active">
                     <div class="about-content">
-                        <div class="about-text">
+                        <div class="about-text" id="about-bio-container">
                             <h2>Felipe <span class="highlight">Nascimento</span></h2>
-                            <p>Felipe Nascimento is an artist, educator, and dance teacher working internationally in Brazilian Zouk and Urban Zouk. Holding a degree in Physical Education from the University of Brasília (UnB), he is also a musician, DJ, and Reiki practitioner. His path brings together diverse fields of knowledge and experience, connecting music, movement, expression, and body awareness.</p>
-                            <p>His relationship with music began long before dance. Trained as a guitarist, he grew up listening to Rock, Heavy Metal and its subgenres, as well as Rap and Hip Hop. This musical background directly shaped the development of his artistic identity and the way he explores musical interpretation through movement.</p>
-                            <p>His journey with Urban Zouk began in 2013, exploring the connections between Brazilian Zouk and Hip Hop culture. In 2015, alongside Michele Canella, he launched the first Urban Zouk class in Brasília, helping to introduce and develop the style in the city. Since then, his work has been defined by the investigation of movement, improvisation, and individual expression within Zouk.</p>
-                            <p>His background in Physical Education adds a technical and scientific perspective to his work. Through biomechanics and the study of human movement, he explores principles of body control, mechanical efficiency, coordination, and adaptability. His teaching aims to build a deeper understanding of movement and the mechanisms behind its execution, empowering dancers to make conscious choices and adapt their dance to different situations.</p>
-                            <p>Musicality is another central pillar of his work. His experience as a musician and, later, as a Brazilian Zouk DJ broadened his connection with different genres, structures, and musical elements. His approach explores the relationship between rhythm, accentuation, dynamics, and interpretation, encouraging dancers to cultivate deeper listening and discover new possibilities of expression within the music.</p>
-                            <p>Alongside his academic and artistic background, Felipe grew up in an esoteric environment, developing an early interest in spirituality and different perspectives on energy and consciousness. He is a Reiki practitioner and maintains an ongoing connection with practices and concepts related to chakras, energetic awareness, and connection. This dimension is an integral part of his personal view on the body and human experience.</p>
-                            <p>His work also extends to the Brazilian Zouk community as a whole. Beyond teaching and DJing, he serves as an official BZDC Jack &amp; Jill judge and coordinator, actively contributing to initiatives focused on the growth and organization of the scene.</p>
-                            <p class="about-closing">Bridging technique and expression, music and movement, science and spirituality, Felipe develops work that seeks to understand dance across all its dimensions — as a bodily practice, an artistic language, and an experience of connection.</p>
+
+                            <div id="bio-short" class="bio-panel active">
+                                <p>Felipe Nascimento is an artist, educator, and dance teacher working internationally in Brazilian Zouk and Urban Zouk. His journey is shaped by the intersection of music, movement, and different ways of understanding the body and its possibilities of expression.</p>
+                                <p>Trained as a guitarist, he grew up immersed in Rock, Heavy Metal, Rap, and Hip Hop, alongside a family environment rooted in esoteric practices and spirituality. These experiences preceded his entry into dance and helped shape an artistic vision that integrates musicality, expression, and awareness. Later, this relationship with music also expanded into his work as a Brazilian Zouk DJ.</p>
+                                <p>His journey with Urban Zouk began in 2013. In 2015, alongside Michele Canella, he launched the first Urban Zouk class in Brasília, contributing to the style's growth in the city. Holding a degree in Physical Education from the University of Brasília (UnB), Felipe incorporates biomechanics and movement science into his approach, connecting technique, body control, improvisation, and musical interpretation.</p>
+                                <p>His work also embraces the energetic and spiritual dimension, present in his life from an early age and deepened through Reiki practice and an ongoing interest in concepts such as chakras and energetic awareness.</p>
+                                <p class="about-closing">Beyond teaching and DJing, he serves as an official BZDC Jack &amp; Jill judge and coordinator. His work moves between science, art, and spirituality, exploring the connections between body, music, expression, and human connection.</p>
+                            </div>
+
+                            <div id="bio-full" class="bio-panel">
+                                <p>Felipe Nascimento is an artist, educator, and dance teacher working internationally in Brazilian Zouk and Urban Zouk. Holding a degree in Physical Education from the University of Brasília (UnB), he is also a musician, DJ, and Reiki practitioner. His path brings together diverse fields of knowledge and experience, connecting music, movement, expression, and body awareness.</p>
+                                <p>His relationship with music began long before dance. Trained as a guitarist, he grew up listening to Rock, Heavy Metal and its subgenres, as well as Rap and Hip Hop. This musical background directly shaped the development of his artistic identity and the way he explores musical interpretation through movement.</p>
+                                <p>His journey with Urban Zouk began in 2013, exploring the connections between Brazilian Zouk and Hip Hop culture. In 2015, alongside Michele Canella, he launched the first Urban Zouk class in Brasília, helping to introduce and develop the style in the city. Since then, his work has been defined by the investigation of movement, improvisation, and individual expression within Zouk.</p>
+                                <p>His background in Physical Education, combined with 10 years of martial arts experience in Shotokan Karate and Kung Fu Wushu, adds a technical, disciplined, and scientific perspective to his work. Drawing from this martial arts foundation, biomechanics, and the study of human movement, he explores principles of body control, grounding, mechanical efficiency, coordination, and adaptability. His teaching aims to build a deeper understanding of movement and the mechanisms behind its execution, empowering dancers to make conscious choices and adapt their dance to different situations.</p>
+                                <p>Musicality is another central pillar of his work. His experience as a musician and, later, as a Brazilian Zouk DJ broadened his connection with different genres, structures, and musical elements. His approach explores the relationship between rhythm, accentuation, dynamics, and interpretation, encouraging dancers to cultivate deeper listening and discover new possibilities of expression within the music.</p>
+                                <p>Alongside his academic and artistic background, Felipe grew up in an esoteric environment, developing an early interest in spirituality and different perspectives on energy and consciousness. He is a Reiki practitioner and maintains an ongoing connection with practices and concepts related to chakras, energetic awareness, and connection. This dimension is an integral part of his personal view on the body and human experience.</p>
+                                <p>His work also extends to the Brazilian Zouk community as a whole. Beyond teaching and DJing, he serves as an official BZDC Jack &amp; Jill judge and coordinator, actively contributing to initiatives focused on the growth and organization of the scene.</p>
+                                <p class="about-closing">Bridging technique and expression, music and movement, science and spirituality, Felipe develops work that seeks to understand dance across all its dimensions — as a bodily practice, an artistic language, and an experience of connection.</p>
+                            </div>
+
+                            <button type="button" id="bio-toggle-btn" class="bio-toggle-btn" aria-expanded="false" onclick="toggleFullBio()">
+                                <span id="bio-toggle-label">Read full biography</span>
+                                <i class="ph ph-caret-down" id="bio-toggle-icon"></i>
+                            </button>
                         </div>
                         <div class="about-image-wrapper">
                             <img src="../assets/felipe.jpeg" alt="Felipe Nascimento" class="about-image">
@@ -210,6 +231,38 @@
             const pageTitle = document.getElementById('page-title');
             if (pageTitle) {
                 pageTitle.innerText = 'Meet Felipe Nascimento';
+            }
+        }
+
+        function toggleFullBio() {
+            const shortBio = document.getElementById('bio-short');
+            const fullBio = document.getElementById('bio-full');
+            const btn = document.getElementById('bio-toggle-btn');
+            const label = document.getElementById('bio-toggle-label');
+            const icon = document.getElementById('bio-toggle-icon');
+            const container = document.getElementById('about-bio-container');
+
+            const isExpanded = fullBio.classList.contains('active');
+
+            if (isExpanded) {
+                fullBio.classList.remove('active');
+                shortBio.classList.add('active');
+                label.innerText = 'Read full biography';
+                icon.className = 'ph ph-caret-down';
+                btn.setAttribute('aria-expanded', 'false');
+                if (container) {
+                    if (window.lenis) {
+                        window.lenis.scrollTo(container, { offset: -100, duration: 0.9 });
+                    } else {
+                        container.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    }
+                }
+            } else {
+                shortBio.classList.remove('active');
+                fullBio.classList.add('active');
+                label.innerText = 'Show summary';
+                icon.className = 'ph ph-caret-up';
+                btn.setAttribute('aria-expanded', 'true');
             }
         }
     </script>

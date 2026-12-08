@@ -117,6 +117,39 @@
         .tab-content.active {
             display: block;
         }
+        .bio-panel {
+            display: none;
+            animation: fadeIn 0.45s ease;
+        }
+        .bio-panel.active {
+            display: block;
+        }
+        .bio-toggle-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.65rem;
+            margin-top: 1.5rem;
+            padding: 0.9rem 1.8rem;
+            background: transparent;
+            color: var(--color-secondary);
+            border: 1.5px solid var(--color-secondary);
+            border-radius: 999px;
+            font-family: 'Outfit', sans-serif;
+            font-size: 0.95rem;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        .bio-toggle-btn:hover {
+            background: rgba(212, 175, 55, 0.12);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(212, 175, 55, 0.15);
+        }
+        .bio-toggle-btn i {
+            font-size: 1.1rem;
+            transition: transform 0.3s ease;
+        }
         @keyframes fadeIn {
             from { opacity: 0; transform: translateY(10px); }
             to { opacity: 1; transform: translateY(0); }
@@ -191,16 +224,32 @@
                 
                 <div id="tab-felipe" class="tab-content active">
                     <div class="about-content">
-                <div class="about-text">
+                <div class="about-text" id="about-bio-container">
                     <h2>Felipe Nascimento</h2>
-                    <p>Felipe Nascimento é artista, educador e professor de dança, com atuação internacional no Brazilian Zouk e no Urban Zouk. Formado em Educação Física pela Universidade de Brasília (UnB), é também músico, DJ e praticante de Reiki. Sua trajetória reúne diferentes campos de conhecimento e experiência, conectando música, movimento, expressão e percepção corporal.</p>
-                    <p>Sua relação com a música começou muito antes da dança. Guitarrista de formação, cresceu ouvindo Rock, Heavy Metal e seus subgêneros, além de Rap e Hip Hop. Essa bagagem musical influenciou diretamente o desenvolvimento de sua identidade artística e sua maneira de explorar as possibilidades de interpretação musical através do movimento.</p>
-                    <p>Seu contato com o Urban Zouk começou em 2013, a partir da exploração das relações entre o Zouk Brasileiro e a cultura Hip Hop. Em 2015, ao lado de Michele Canella, iniciou a primeira turma de Urban Zouk de Brasília, contribuindo para introduzir e desenvolver o estilo na cidade. Desde então, sua trajetória tem sido marcada pela investigação do movimento, da improvisação e das possibilidades de expressão individual dentro do Zouk.</p>
-                    <p>Sua formação em Educação Física acrescenta uma perspectiva técnica e científica ao seu trabalho. Através da biomecânica e do estudo do movimento humano, explora princípios de controle corporal, eficiência mecânica, coordenação e adaptabilidade. Seu ensino busca desenvolver a compreensão dos movimentos e dos mecanismos envolvidos em sua execução, permitindo que os dançarinos façam escolhas conscientes e adaptem sua dança a diferentes situações.</p>
-                    <p>A musicalidade é outra dimensão central de sua atuação. Sua experiência como músico e, posteriormente, como DJ de Zouk Brasileiro ampliou sua relação com diferentes gêneros, estruturas e elementos musicais. Seu trabalho explora a relação entre ritmo, acentuação, dinâmica e interpretação, incentivando os dançarinos a desenvolverem uma escuta mais aprofundada e a encontrarem diferentes possibilidades de expressão na música.</p>
-                    <p>Paralelamente à sua formação acadêmica e artística, Felipe cresceu em um ambiente de vivência esotérica, desenvolvendo desde cedo interesse por espiritualidade e diferentes perspectivas sobre energia e consciência. É praticante de Reiki e mantém uma relação com práticas e conceitos ligados a chakras, percepção energética e conexão. Essa dimensão faz parte de sua visão pessoal sobre o corpo e as experiências humanas.</p>
-                    <p>Sua atuação também se estende à comunidade do Zouk Brasileiro. Além de professor e DJ, trabalha como jurado e coordenador oficial de Jack &amp; Jill pelo BZDC, participando de iniciativas relacionadas ao desenvolvimento e à organização da cena.</p>
-                    <p class="about-closing">Entre a técnica e a expressão, a música e o movimento, a ciência e a espiritualidade, Felipe desenvolve um trabalho que busca compreender a dança em suas diferentes dimensões — como prática corporal, linguagem artística e experiência de conexão.</p>
+                    
+                    <div id="bio-short" class="bio-panel active">
+                        <p>Felipe Nascimento é artista, educador e professor de dança, com atuação internacional no Brazilian Zouk e no Urban Zouk. Sua trajetória é marcada pelo encontro entre música, movimento e diferentes formas de compreender o corpo e suas possibilidades de expressão.</p>
+                        <p>Guitarrista de formação, cresceu imerso no Rock, Heavy Metal, Rap e Hip Hop, em paralelo a um ambiente familiar de vivência esotérica e espiritualidade. Essas experiências antecederam sua entrada na dança e contribuíram para uma visão artística que integra musicalidade, expressão e percepção. Mais tarde, essa relação com a música também se expandiu para o trabalho como DJ de Zouk Brasileiro.</p>
+                        <p>Seu contato com o Urban Zouk começou em 2013. Em 2015, ao lado de Michele Canella, iniciou a primeira turma do estilo em Brasília, contribuindo para seu desenvolvimento na cidade. Formado em Educação Física pela Universidade de Brasília (UnB), Felipe incorpora conhecimentos de biomecânica e estudo do movimento à sua abordagem, conectando técnica, controle corporal, improvisação e interpretação musical.</p>
+                        <p>Sua atuação também contempla a dimensão energética e espiritual, presente em sua trajetória desde cedo e aprofundada através da prática de Reiki e do interesse por conceitos como chakras e percepção energética.</p>
+                        <p class="about-closing">Além de professor e DJ, atua como jurado e coordenador oficial de Jack &amp; Jill pelo BZDC. Seu trabalho transita entre ciência, arte e espiritualidade, explorando as relações entre corpo, música, expressão e conexão.</p>
+                    </div>
+
+                    <div id="bio-full" class="bio-panel">
+                        <p>Felipe Nascimento é artista, educador e professor de dança, com atuação internacional no Brazilian Zouk e no Urban Zouk. Formado em Educação Física pela Universidade de Brasília (UnB), é também músico, DJ e praticante de Reiki. Sua trajetória reúne diferentes campos de conhecimento e experiência, conectando música, movimento, expressão e percepção corporal.</p>
+                        <p>Sua relação com a música começou muito antes da dança. Guitarrista de formação, cresceu ouvindo Rock, Heavy Metal e seus subgêneros, além de Rap e Hip Hop. Essa bagagem musical influenciou diretamente o desenvolvimento de sua identidade artística e sua maneira de explorar as possibilidades de interpretação musical através do movimento.</p>
+                        <p>Seu contato com o Urban Zouk começou em 2013, a partir da exploração das relações entre o Zouk Brasileiro e a cultura Hip Hop. Em 2015, ao lado de Michele Canella, iniciou a primeira turma de Urban Zouk de Brasília, contribuindo para introduzir e desenvolver o estilo na cidade. Desde então, sua trajetória tem sido marcada pela investigação do movimento, da improvisação e das possibilidades de expressão individual dentro do Zouk.</p>
+                        <p>Sua formação em Educação Física, aliada a um background de 10 anos nas artes marciais — entre o Karatê Shotokan e o Kung Fu Wushu —, acrescenta uma perspectiva técnica, disciplinada e científica ao seu trabalho. Através dessa vivência corporal, da biomecânica e do estudo do movimento humano, explora princípios de controle corporal, base, eficiência mecânica, coordenação e adaptabilidade. Seu ensino busca desenvolver a compreensão dos movimentos e dos mecanismos envolvidos em sua execução, permitindo que os dançarinos façam escolhas conscientes e adaptem sua dança a diferentes situações.</p>
+                        <p>A musicalidade é outra dimensão central de sua atuação. Sua experiência como músico e, posteriormente, como DJ de Zouk Brasileiro ampliou sua relação com diferentes gêneros, estruturas e elementos musicais. Seu trabalho explora a relação entre ritmo, acentuação, dinâmica e interpretação, incentivando os dançarinos a desenvolverem uma escuta mais aprofundada e a encontrarem diferentes possibilidades de expressão na música.</p>
+                        <p>Paralelamente à sua formação acadêmica e artística, Felipe cresceu em um ambiente de vivência esotérica, desenvolvendo desde cedo interesse por espiritualidade e diferentes perspectivas sobre energia e consciência. É praticante de Reiki e mantém uma relação com práticas e conceitos ligados a chakras, percepção energética e conexão. Essa dimensão faz parte de sua visão pessoal sobre o corpo e as experiências humanas.</p>
+                        <p>Sua atuação também se estende à comunidade do Zouk Brasileiro. Além de professor e DJ, trabalha como jurado e coordenador oficial de Jack &amp; Jill pelo BZDC, participando de iniciativas relacionadas ao desenvolvimento e à organização da cena.</p>
+                        <p class="about-closing">Entre a técnica e a expressão, a música e o movimento, a ciência e a espiritualidade, Felipe desenvolve um trabalho que busca compreender a dança em suas diferentes dimensões — como prática corporal, linguagem artística e experiência de conexão.</p>
+                    </div>
+
+                    <button type="button" id="bio-toggle-btn" class="bio-toggle-btn" aria-expanded="false" onclick="toggleFullBio()">
+                        <span id="bio-toggle-label">Ler biografia completa</span>
+                        <i class="ph ph-caret-down" id="bio-toggle-icon"></i>
+                    </button>
                 </div>
                 <div class="about-image-wrapper">
                     <!-- Imagem atualizada para o formato exato que foi salvo -->
@@ -373,6 +422,38 @@
             const pageTitle = document.getElementById('page-title');
             if (pageTitle) {
                 pageTitle.innerText = 'Conheça Felipe Nascimento';
+            }
+        }
+
+        function toggleFullBio() {
+            const shortBio = document.getElementById('bio-short');
+            const fullBio = document.getElementById('bio-full');
+            const btn = document.getElementById('bio-toggle-btn');
+            const label = document.getElementById('bio-toggle-label');
+            const icon = document.getElementById('bio-toggle-icon');
+            const container = document.getElementById('about-bio-container');
+
+            const isExpanded = fullBio.classList.contains('active');
+
+            if (isExpanded) {
+                fullBio.classList.remove('active');
+                shortBio.classList.add('active');
+                label.innerText = 'Ler biografia completa';
+                icon.className = 'ph ph-caret-down';
+                btn.setAttribute('aria-expanded', 'false');
+                if (container) {
+                    if (window.lenis) {
+                        window.lenis.scrollTo(container, { offset: -100, duration: 0.9 });
+                    } else {
+                        container.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    }
+                }
+            } else {
+                shortBio.classList.remove('active');
+                fullBio.classList.add('active');
+                label.innerText = 'Ver versão resumida';
+                icon.className = 'ph ph-caret-up';
+                btn.setAttribute('aria-expanded', 'true');
             }
         }
     </script>
